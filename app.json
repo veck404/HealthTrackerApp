@@ -11,9 +11,7 @@
       "resizeMode": "contain",
       "backgroundColor": "#1B1D2C"
     },
-    "assetBundlePatterns": [
-      "**/*"
-    ],
+    "assetBundlePatterns": ["**/*"],
     "ios": {
       "googleServicesFile": "./GoogleService-Info.plist",
       "supportsTablet": true,
@@ -49,6 +47,15 @@
       "eas": {
         "projectId": "db392b26-869f-459f-a0b4-f99798cb345f"
       }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET"
+      ],
+      "package": "com.stateofhealh.tracker",
+      "googleServicesFile": "./google-services.json"
     }
   }
 }
